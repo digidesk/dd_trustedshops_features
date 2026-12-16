@@ -11,6 +11,12 @@ REGELN DIESER DATEI:
 
 # digidesk - media solutions - Trusted Shops Reviews Toolkit
 
+# v3.0.8 - 16.12.2026
+
+| Typ         | Ticket-ID | Beschreibung                              |
+|-------------|-----------|-------------------------------------------|
+| enhancement | DDST-1875 | Kompatibilität mit OXID 7.6.x hergestellt |
+
 # v3.0.7 - 05.11.2026
 
 | Typ    | Ticket-ID | Beschreibung                                                                                                                              |
